@@ -36,11 +36,11 @@ const HamMenu = ({isOpen, setIsOpen}) => {
         </div>
         <div>
           <p className="m-0 text-gray">Email</p>
-          <p className="m-0">Info@bexon.com</p>
+          <p className="m-0">hello@codecampus.dev</p>
         </div>
         <div>
           <p className="m-0 text-gray">Location</p>
-          <p className="m-0">256, Ashirwad township 2, udhna, surat</p>
+          <p className="m-0">Online, student project portfolio</p>
         </div>
       </div>
 

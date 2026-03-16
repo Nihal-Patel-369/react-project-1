@@ -1,30 +1,21 @@
-import Navbar from "./Navbar"
-import NavRight from "./NavRight"
-import Logo from "./Logo"
-import HamMenu from "./HamMenu"
-import "./header.css"
 import { useState } from "react"
-import MenuBtn from "./MenuBtn"
+import "./header.css"
 
 const Header = () => {
-  const [isOpen, setIsOpen ] = useState(false);
-
+  const [open, setOpen] = useState(false)
   return (
-    <>
-      <div className="px-2 py-2 d-flex justify-content-between align-items-center">
-        <Logo variant="dark" />
-        <Navbar />
-        <NavRight />
-
-        {/* ham menu and overlay */}
-        <MenuBtn isOpen={isOpen} setIsOpen={setIsOpen} />
-        { isOpen ? <div className="overlay" onClick={()=>{setIsOpen(!isOpen)}}></div> : ''}
-        
-        
-        <HamMenu isOpen={isOpen} setIsOpen={setIsOpen} />
-
+    <header className="header-box">
+      <div className="header-inner">
+        <div className="logo-text">CodeCampus</div>
+        <button className="nav-toggle" onClick={() => setOpen(!open)}>{open ? "Close" : "Menu"}</button>
       </div>
-    </>
+      <nav className={`nav-simple ${open ? "show" : ""}`}>
+        <a href="#home">Home</a>
+        <a href="#about">About</a>
+        <a href="#skills">Skills</a>
+        <a href="#projects">Projects</a>
+      </nav>
+    </header>
   )
 }
 

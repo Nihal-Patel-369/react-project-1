@@ -1,23 +1,15 @@
 import { aboutBanner } from "../../../constants/constants"
-import AboutInfo from "./AboutInfo"
 import "./about.css"
 
 const About = () => {
   return (
-    <section className="mt-10">
-      <div className="container">
-        <div className="row flex-column-reverse flex-lg-row gy-5 gy-lg-0">
-
-          <div className="col-lg-6">
-            <div className="about-banner-container d-flex justify-content-center">
-              <img className="rounded-3 img-fluid" src={aboutBanner} alt="" />
-            </div>
-          </div>
-
-          <div className="col-lg-6">
-            <AboutInfo />
-          </div>
-
+    <section id="about" className="about-simple">
+      <div className="about-top">
+        <img src={aboutBanner} alt="about" className="about-image" />
+        <div>
+          <h2>About Me</h2>
+          <p>I am a beginner who is learning React by rewriting sections and building components.</p>
+          <p>This project shows simple useState, mapping, and navigation with minimal dependencies.</p>
         </div>
       </div>
     </section>

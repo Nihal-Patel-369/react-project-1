@@ -1,36 +1,34 @@
-@import url('https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap');
-@import url('https://fonts.googleapis.com/css2?family=Londrina+Outline&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap');
 
-@font-face {
-  font-family: "lausanne";
-  src: url("/font/Lausanne-500.woff2") format("woff2");
-  font-weight: 500;
-  font-style: normal;
-  font-display: swap;
+:root {
+  --bg: #f2f7fb;
+  --panel: rgba(255, 255, 255, 0.72);
+  --text: #1a2e45;
+  --muted: #556e86;
+  --accent: #2e95f2;
+  --accent-soft: rgba(46,149,242,0.15);
+  --border: #d3e0ea;
 }
-
+*{box-sizing:border-box;}
 body{
-  font-family: "Roboto", sans-serif;
-  color: #333 !important;
-  /* height: 500vh; */
+  margin: 0;
+  font-family: 'Inter', sans-serif;
+  color: var(--text);
+  background: radial-gradient(circle at top left, #d9eefc 0%, #eef6fb 50%, var(--bg) 100%);
 }
+a{ color: inherit; text-decoration: none; }
+::selection{ background: var(--accent-soft); }
+.app-main{ max-width: 1180px; margin: 0 auto; padding: 0 18px 28px; }
+.main-content{ margin-top: 20px; }
+section{ scroll-margin-top: 100px; }
+section h2, section h3 { letter-spacing: 0.01em; }
+button{ cursor: pointer; outline: none; transition: transform 180ms ease, background-color 180ms ease; }
+button:hover{ transform: translateY(-1px); }
+*::-webkit-scrollbar{ width: 10px; }
+*::-webkit-scrollbar-track{ background: #e8f1f9; }
+*::-webkit-scrollbar-thumb{ background: #9abedb; border-radius: 8px; }
 
-::selection{
-  color: white;
-  background: #111;
-}
 
-.bg-custom-main{
-  background-color: #EBEFEF;
-}
-
-.bg-custom-hero{
-  background-color: #D7E4E4;
-}
-
-.bg-custom-gray{
-  background-color: #278888;
-}
 
 .border-custom-gray{
   border: 1px solid #27888853;

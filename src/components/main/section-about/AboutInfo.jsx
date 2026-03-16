@@ -6,25 +6,25 @@ const AboutInfo = () => {
   return (
       <div>
 
-        <SectionSubHeading text="ABOUT OUR COMPANY" />
+        <SectionSubHeading text="ABOUT THE PROJECT" />
 
-        <h2 className="display-5 fw-normal mt-4">Powering Innovation Through Partnerships with our Brands and Many Companies</h2>
+        <h2 className="display-5 fw-normal mt-4">A simple portfolio-style site built with React hooks, component composition, and CSS modules.</h2>
 
         <div className="mt-4">
           <Clients />
         </div>
 
-        <p className="fs-5 w-75 pe-5 text-body-secondary">Recognized by industryaward leaders, award winning team has been a proven record</p>
+        <p className="fs-5 w-75 pe-5 text-body-secondary">Learning by doing is the best approach. This sample shows reusable cards, lists, and a little interactive menu.</p>
 
         <div className="w-75 border-top-gray mt-5 about-border-deco">
           <div className="d-flex gap-3 pt-3">
             <div>
-              <p className="m-0 fw-normal display-1">20M</p>
-              <p className="m-0 text-secondary">Reach Worldwide empower dreams everywhere</p>
+              <p className="m-0 fw-normal display-1">5</p>
+              <p className="m-0 text-secondary">Sections created in one day</p>
             </div>
             <div>
-              <p className="m-0 fw-normal display-1">8.5X</p>
-              <p className="m-0 text-secondary">Faster Growth starts smart solutions today</p>
+              <p className="m-0 fw-normal display-1">12</p>
+              <p className="m-0 text-secondary">Reusable components in the project</p>
             </div>
           </div>
         </div>

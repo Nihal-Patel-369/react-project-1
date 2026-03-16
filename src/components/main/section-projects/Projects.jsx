@@ -1,16 +1,19 @@
-import ProjectCards from "./ProjectCards";
-import ProjectsHeading from "./ProjectsHeading"
+import { projects } from "../../../constants/constants"
 import "./projects.css"
-import { useState } from "react"
-
 
 const Projects = () => {
-  const[category, setCategory] = useState("All");
   return (
-    <section className="mt-10">
-     <ProjectsHeading category={category} setCategory={setCategory} />
-
-      <ProjectCards />
+    <section id="projects" className="projects-simple">
+      <h2>Mini Projects</h2>
+      <div className="project-list">
+        {projects.map((item, idx) => (
+          <div key={idx} className="project-card">
+            {item.img && <img src={item.img} alt={item.title} className="project-thumb" />}
+            <h3>{item.title}</h3>
+            <span>{item.tag}</span>
+          </div>
+        ))}
+      </div>
     </section>
   )
 }

@@ -26,11 +26,11 @@ const FooterNav = () => {
 
         <div className="col-md-4 z-5">
           <div>
-            <h4>Our Offices</h4>
-            <p className="text-gray">993 Renner Burg, West Rond, MT 94251-030, USA.</p>
-            <p className="m-0 fw-bolder">P:+1(009)544-7818</p>
-            <p className="m-0 fw-bolder">M:support@bexon.com</p>
-            <p className="text-gray mt-3"><span><RiTimeLine /></span> Mon-Frid 10am-10pm</p>
+            <h4>Contact Info</h4>
+            <p className="text-gray">Remote student workspace</p>
+            <p className="m-0 fw-bolder">P:+1 (123) 456-7890</p>
+            <p className="m-0 fw-bolder">M:hello@codecampus.dev</p>
+            <p className="text-gray mt-3"><span><RiTimeLine /></span> Wed-Sun 10am-8pm</p>
           </div>
         </div>
 

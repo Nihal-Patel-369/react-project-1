@@ -1,14 +1,45 @@
-.process-section{
-  background-color: #111d20 !important;
+.process-simple{
+  margin-top: 20px;
+  padding: 30px 20px;
+  background: rgba(255,255,255,0.90);
+  border: 1px solid var(--border);
+  border-radius: 16px;
+  box-shadow: 0 14px 32px rgba(23, 74, 114, 0.08);
 }
-.process-card{
-  background-color: #253233;
-  transition: all 0.3s linear;
+.process-simple h2{
+  margin: 0 0 16px;
+  color: #1f3b60;
+  text-align: center;
 }
-.solutions-card:hover{
-  background-color: #288A89;
+.process-items{
+  display: grid;
+  gap: 14px;
+}
+.process-item{
+  display: flex;
+  gap: 12px;
+  align-items: flex-start;
+  padding: 14px;
+  border-radius: 11px;
+  border: 1px solid #d7e8f4;
+  background: #f8fcff;
+  transition: transform 0.2s ease;
+}
+.process-item:hover{ transform: translateY(-2px); }
+.process-item-number{
+  min-width: 34px;
+  height: 34px;
+  border-radius: 50%;
+  background: #186fbc;
   color: white;
+  font-weight: 700;
+  display: flex;
+  align-items: center;
+  justify-content: center;
 }
+.process-item h3{ margin: 0 0 4px; }
+.process-item p{ margin: 0; color: #4f6a7f; }
+
 
 .process-serial{
   position: absolute;

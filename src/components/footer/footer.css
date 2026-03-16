@@ -1,69 +1,13 @@
-.footer-section{
-  background-color: #111d20 !important;
+.footer-simple{
+  margin-top: 20px;
+  padding: 20px 12px;
+  background: rgba(255, 255, 255, 0.88);
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  text-align: center;
+  color: #1f3d5c;
+  box-shadow: 0 8px 20px rgba(12, 50, 76, 0.09);
 }
-
-.bg-shape-widget {
-    position: absolute;
-    bottom: -160px;
-    inset-inline-start: -50px;
-    width: 362px;
-    height: 372px;
-    opacity: 1;
-    filter: blur(110px);
-    z-index: 1;
-    border-radius: 50%;
-    background: #1e8a8a;
-}
-
-.z-5{
-  z-index: 5 !important;
-}
-
-.footer-img{
-  position: absolute;
-  right: 0px;
-  bottom: 0;
-}
-
-.footer-badge{
-  position: relative;
-}
-.footer-badge::before{
-  content: "NEW";
-  position: absolute;
-  background-color: gray;
-  color: white;
-  border-radius: 30px;
-  font-size: 10px;
-  font-weight: bolder;
-  padding: 2px 5px;
-  right: -40px;
-  top: 0px;
-}
+.footer-simple p{ margin: 4px 0; font-size: 0.95rem; }
 
 
-.newsLetterBg{
-  background-color: #1e8a8a38;
-  padding: 40px 40px 40px 40px
-}
-
-.newsLetterBg input{
-  background-color: #3b4c4f;  
-  border: none;
-  width: 100%;
-  outline: none;
-}
-
-.newsLetterBg input::placeholder{
-  color: rgb(174, 174, 174);
-}
-
-.input-wrapper{
-  background-color: #3b4c4f;
-}
-
-@media (max-width: 580px) {
-  .newsLetterBg input::placeholder{
-    text-align: center;
-  }
-}
